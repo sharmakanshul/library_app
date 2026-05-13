@@ -6,7 +6,7 @@
           <div class = "row">
             <div class = "col-md-12">
               <div class = "thumbnail">
-                <%= image_tag book.picture_url().to_s %>   
+                <%= image_tag('https://via.placeholder.com/150x200/cccccc/666666?text=Book', alt: 'Book Cover') %>     
                 <div class = caption >
                   <strong><%= link_to "#{book.name}", book %></strong>
                 </div>

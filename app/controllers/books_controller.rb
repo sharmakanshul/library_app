@@ -9,6 +9,7 @@ class BooksController < ApplicationController
 	end
 
 	def create
+		debugger
 		@book = Book.new(book_params)
 		if @book.save
 			flash[:success] = "Book saved successfully"
@@ -50,7 +51,7 @@ class BooksController < ApplicationController
 	private
 
 	def book_params
-		params.require(:book).permit(:name, :author, :no_of_copies, :picture)
+		params.require(:book).permit(:name, :author, :no_of_copies)
 	end
 
 	def authenticate_book_keeper

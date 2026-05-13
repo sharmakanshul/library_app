@@ -13,7 +13,8 @@ Rails.application.routes.draw do
   resources :issue_details, only: [:create, :edit, :update]
   resources :books do
     member do
-      get :issue, :issue_record
+      get :issue
+      get :issue_record
     end
   end
   root 'welcome#home'
